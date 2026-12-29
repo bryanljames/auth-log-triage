@@ -11,11 +11,14 @@ Zero-dependency Python CLI tool that parses SSH/syslog authentication logs, dete
 
 ## Usage
 
+```powershell
 python auth_log_triage.py --input tests\fixtures\sample_auth.log --threshold 5 --window-minutes 5 --output-csv samples\report.csv --output-json samples\report.json
 python auth_log_triage.py --input tests\fixtures\sample_auth.log --no-color
+```
+
 
 ## Sample Output
-
+```
 AUTH LOG TRIAGE SUMMARY
 --------------------------------------------------------------------
   Source File:       tests\fixtures\sample_auth.log
@@ -30,6 +33,7 @@ AUTH LOG TRIAGE SUMMARY
 
   CSV  -> samples\report.csv
   JSON -> samples\report.json
+```
 
 ## Assumptions & Limitations
 
