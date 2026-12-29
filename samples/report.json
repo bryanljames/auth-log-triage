@@ -1,0 +1,29 @@
+[
+  {
+    "ip": "192.0.2.10",
+    "total_failures": 6,
+    "max_in_window": 6,
+    "window_minutes": 5,
+    "flagged": true,
+    "targeted_users": [
+      "admin",
+      "oracle",
+      "root",
+      "test"
+    ],
+    "first_seen": "2026-12-29 10:00:01",
+    "last_seen": "2026-12-29 10:01:28"
+  },
+  {
+    "ip": "198.51.100.25",
+    "total_failures": 2,
+    "max_in_window": 2,
+    "window_minutes": 5,
+    "flagged": false,
+    "targeted_users": [
+      "bryan"
+    ],
+    "first_seen": "2026-12-29 10:02:00",
+    "last_seen": "2026-12-29 10:03:15"
+  }
+]
