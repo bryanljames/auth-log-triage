@@ -1,0 +1,9 @@
+﻿Dec 29 10:00:01 web-01 sshd[1001]: Failed password for invalid user admin from 192.0.2.10 port 51234 ssh2
+Dec 29 10:00:18 web-01 sshd[1002]: Failed password for invalid user admin from 192.0.2.10 port 51235 ssh2
+Dec 29 10:00:35 web-01 sshd[1003]: Failed password for invalid user root from 192.0.2.10 port 51236 ssh2
+Dec 29 10:00:52 web-01 sshd[1004]: Failed password for invalid user oracle from 192.0.2.10 port 51237 ssh2
+Dec 29 10:01:10 web-01 sshd[1005]: Failed password for invalid user test from 192.0.2.10 port 51238 ssh2
+Dec 29 10:01:28 web-01 sshd[1006]: Failed password for invalid user admin from 192.0.2.10 port 51239 ssh2
+Dec 29 10:02:00 web-01 sshd[1007]: Failed password for bryan from 198.51.100.25 port 54001 ssh2
+Dec 29 10:03:15 web-01 sshd[1008]: Failed password for bryan from 198.51.100.25 port 54002 ssh2
+Dec 29 10:03:40 web-01 sshd[1009]: Accepted publickey for bryan from 203.0.113.5 port 55100 ssh2
